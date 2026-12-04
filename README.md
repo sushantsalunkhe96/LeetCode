@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0608-tree-node](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0608-tree-node) |
 | [0620-not-boring-movies](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1068-product-sales-analysis-i) |
+| [1070-product-sales-analysis-iii](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1148-article-views-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1174-immediate-food-delivery-ii) |
 | [1251-average-selling-price](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1251-average-selling-price) |

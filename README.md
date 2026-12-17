@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |

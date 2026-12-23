@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0035-search-insert-position) |
 | [0283-move-zeroes](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0283-move-zeroes) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0283-move-zeroes) |
 ## String

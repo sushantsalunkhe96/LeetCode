@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0058-length-of-last-word](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0412-fizz-buzz) |
 | [1108-defanging-an-ip-address](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1678-goal-parser-interpretation) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Math
@@ -142,4 +144,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->

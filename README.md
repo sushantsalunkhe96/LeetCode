@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sushantsalunkhe96/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Binary Search
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1678-goal-parser-interpretation) |
 | [1816-truncate-sentence](https://github.com/sushantsalunkhe96/LeetCode/tree/master/1816-truncate-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/sushantsalunkhe96/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
@@ -146,4 +148,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sushantsalunkhe96/LeetCode/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sushantsalunkhe96/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
